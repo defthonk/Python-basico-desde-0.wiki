@@ -36,5 +36,20 @@ Ejemplo 1
 
 ![image](https://user-images.githubusercontent.com/90302182/191899041-df31f288-97bf-4237-9fc1-2701854b2223.png)
 
+4. **Tipado dinamico**
+
+Podemos agregar 2 tipos de variables con el mismo nombre y Python va a respetar cada variable
+
+* `valor = 10`
+
+* `print(valor)`
+
+* `valor = "Juan"`
+
+* `print(valor)`
+
+![image](https://user-images.githubusercontent.com/90302182/191903775-ca0a68ee-f488-440e-97ed-6a9eb77164b5.png)
+
+Lo que quiero explicar con esto es que tenemos la variable valor y otra variable con el mismo nombre, Python va a respetar la primera
 
 
